@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Necxify - All AI Tools In One Place</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{background:#0a0a0a;color:white;font-family:Arial;margin:0;padding:20px}
+h1{font-size:32px;text-align:center}
+h1 span{color:#4d7cff}
+p{text-align:center;color:#aaa}
+.search{width:90%;max-width:500px;display:block;margin:20px auto;padding:12px;border-radius:10px;border:1px solid #333;background:#1a1a1a;color:white}
+h2{margin-top:30px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#1a1a1a;border:1px solid #333;padding:15px;border-radius:12px;text-decoration:none;color:white}
+.card b{font-size:17px}
+.card small{color:#aaa;display:block;margin-top:5px}
+.card:hover{border-color:#4d7cff}
+.footer{text-align:center;color:#555;margin-top:40px;font-size:12px}
+</style>
+</head>
+<body>
+<h1>Necx<span>ify</span></h1>
+<p>All AI Tools In One Place. Free.</p>
+<input class="search" placeholder="Search AI tools..." onkeyup="searchTools(this.value)">
+<h2>💬 Chat AI</h2>
+<div class="grid" id="tools">
+<a class="card" href="https://chat.deepseek.com" target="_blank"><b>DeepSeek</b><small>Free smart chat AI</small></a>
+<a class="card" href="https://chatgpt.com" target="_blank"><b>ChatGPT</b><small>Most popular AI chat</small></a>
+<a class="card" href="https://gemini.google.com" target="_blank"><b>Gemini</b><small>Google AI chat</small></a>
+<a class="card" href="https://claude.ai" target="_blank"><b>Claude</b><small>Best for writing & code</small></a>
+</div>
+<h2>🎨 Image AI</h2>
+<div class="grid">
+<a class="card" href="https://www.midjourney.com" target="_blank"><b>Midjourney</b><small>Best AI images</small></a>
+<a class="card" href="https://labs.openai.com" target="_blank"><b>DALL-E</b><small>OpenAI image maker</small></a>
+<a class="card" href="https://leonardo.ai" target="_blank"><b>Leonardo AI</b><small>Free image generator</small></a>
+<a class="card" href="https://ideogram.ai" target="_blank"><b>Ideogram</b><small>Text in images</small></a>
+</div>
+<h2>🎬 Video AI</h2>
+<div class="grid">
+<a class="card" href="https://runwayml.com" target="_blank"><b>Runway</b><small>AI video editor</small></a>
+<a class="card" href="https://pika.art" target="_blank"><b>Pika</b><small>Text to video</small></a>
+<a class="card" href="https://klingai.com" target="_blank"><b>Kling</b><small>Realistic AI video</small></a>
+</div>
+<h2>💻 Code AI</h2>
+<div class="grid">
+<a class="card" href="https://github.com/features/copilot" target="_blank"><b>Muse</b><small>AI coding helper</small></a>
+<a class="card" href="https://cursor.com" target="_blank"><b>Cursor</b><small>AI code editor</small></a>
+<a class="card" href="https://replit.com" target="_blank"><b>Replit</b><small>Code online free</small></a>
+</div>
+<h2>🎵 Music AI</h2>
+<div class="grid">
+<a class="card" href="https://suno.com" target="_blank"><b>Suno</b><small>Make songs with AI</small></a>
+<a class="card" href="https://udio.com" target="_blank"><b>Udio</b><small>AI music maker</small></a>
+</div>
+<div class="footer">Made by Necxify © 2026</div>
+<script>
+function searchTools(v){
+  v=v.toLowerCase();
+  document.querySelectorAll('.card').forEach(c=>{
+    c.style.display=c.innerText.toLowerCase().includes(v)?'block':'none';
+  });
+}
+</script>
+</body>
+</html>
